@@ -1,8 +1,12 @@
 Welcome to the Amateur-Rocket-Sims wiki!
 
-static stability refers to the stability of a rocket in terms of if it returns to facing prograde (in the direction of its velocity vector). This is just if it returns to facing upward if its disturbed by something like wind (Wind blowing horizontally causes the rocket to tilt into the wind, called weathercocking.
+# What is Dynamic Stability?
+Static stability refers to the stability of a rocket in terms of whether it returns to facing prograde (in the direction of its velocity vector). This is just if it returns to facing upward if its disturbed by something like wind (Wind blowing horizontally causes the rocket to tilt into the wind, called weathercocking).
 
-Dynamic Stability also considers how the rocket returns to facing prograde over time (think damping of sinusoidal functions). There are several factors you need to consider for dynamic stability analysis:
+Dynamic stability also addresses how a rocket returns to a prograde attitude over time, including the damping of oscillatory motion rather than just initial restoring tendencies. If these effects are not properly accounted for, lightly damped or coupled dynamic modes can persist or grow during the coast phase, leading to coning, pitch–roll–yaw coupling, resonance, or structural flexibility (aeroelastic effects).
+
+## Mathematical Factors in Dynamic Stability
+There are several factors you need to consider for dynamic stability analysis:
 
 Longitudinal Moment of Inertia
 Corrective Moment Coefficient
