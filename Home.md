@@ -15,7 +15,7 @@ Radial Moment of Inertia
 Natural Frequency
 Damping Ratio
 
-Honestly, it’s easiest to link several great Apogee newsletters:
+Honestly, it’s easiest to link several great Apogee newsletters. Several NAR issues have been compiled in files as well.
 
 Moment of Inertia: https://www.apogeerockets.com/education/downloads/Newsletter192.pdf
 Corrective Moment Coefficient: https://www.apogeerockets.com/education/downloads/Newsletter193.pdf
